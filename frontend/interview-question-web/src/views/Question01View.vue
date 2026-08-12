@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { computed, ref } from 'vue'
+import { ref } from 'vue'
 
 interface PersonForm {
   firstName: string
@@ -39,10 +39,6 @@ const errors = ref<FormErrors>({})
 const profileInput = ref<HTMLInputElement | null>(null)
 
 const isSaving = ref(false)
-
-const isFormValid = computed(() => {
-  return Object.keys(validateForm()).length === 0
-})
 
 /**
  * Email validation
@@ -187,13 +183,6 @@ async function save() {
   isSaving.value = true
 
   try {
-    /*
-     * ตอนนี้ยังไม่เชื่อม Backend
-     *
-     * ขั้นต่อไปจะเปลี่ยนตรงนี้เป็น:
-     *
-     * await personApi.createPerson(...)
-     */
 
     await new Promise((resolve) => setTimeout(resolve, 500))
 
@@ -213,7 +202,6 @@ function openDatePicker() {
 function onDateSelected(event: Event) {
   const target = event.target as HTMLInputElement
 
-  // กรณีกด Clear ใน Calendar
   if (!target.value) {
     form.value.birthDay = ''
     delete errors.value.birthDay

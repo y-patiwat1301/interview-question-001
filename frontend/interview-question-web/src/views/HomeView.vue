@@ -22,16 +22,10 @@ const questions: Question[] = [
     description: 'ข้อมูล Occupation สามารถ Mockup Data Combo box ได้',
   },
   {
-    number: '03',
-    code: 'IT 04-3',
-    title: 'Question 03',
-    description: 'Profile เก็บข้อมูลเป็น Base64',
-  },
-  {
-    number: '04',
-    code: 'IT 04-4',
-    title: 'Question 04',
-    description: 'เมื่อทำการกด Save แล้วจะแสดง ID ข้อข้อมูลที่ถูกสร้างโดยฐานข้อมูล และขึ้นข้อความ save data success และทำการล้างข้อมูลที่ทำการกรอกออก',
+    number: '03-04',
+    code: 'IT 04-(03-04)',
+    title: 'Question 03-04',
+    description: 'Profile เก็บข้อมูลเป็น Base64 - เมื่อทำการกด Save แล้วจะแสดง ID ข้อข้อมูลที่ถูกสร้างโดยฐานข้อมูล และขึ้นข้อความ save data success และทำการล้างข้อมูลที่ทำการกรอกออก',
   },
   {
     number: '05',
